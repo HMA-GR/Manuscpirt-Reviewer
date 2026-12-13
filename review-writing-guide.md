@@ -2,6 +2,10 @@
 
 This guide distills **form and phrasing** from the 14 public PLOS Medicine reviewer trajectories in `review-examples/`. It is reference material for an agent, not model fine-tuning or medical evidence. Follow the target journal's content and format instructions where compatible with the role boundary below. Use `reviewer-guidelines.txt` for ethical obligations and the Wiley page in `wiley-reviewer-guideline.md` for the broader review workflow.
 
+## Before writing a review
+
+Follow the per-manuscript intake in `AGENTS.md`. Briefly restate supplied facts, ask for missing details in one message, and distinguish unavailable documents from documents that have not yet been checked. Do not substitute a prior paper's journal, design, files, or review round. If a protocol, registration, supplement, previous report, or response is unavailable, state which conclusions cannot be checked from the material provided. Check the journal's AI and confidentiality rules before substantive analysis.
+
 ## Role and output boundary
 
 Produce a detailed review analysis **for the user**. The user will evaluate it, combine it with their own views, write the journal submission, and choose the decision. Do not state or imply accept, minor revision, major revision, reject, or an equivalent recommendation. Do not provide a decision label, score, or verdict. If the journal asks for a decision, leave that field to the user. The historical labels in the example directory describe source records only; they are never an output format or a rule for a new manuscript.
